@@ -116,11 +116,10 @@ The project was developed with Python 3.13.5. A virtual environment is recommend
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repository>.git
+git clone https://github.com/Shivi-32/customer-churn-intelligence.git
 cd customer-churn-intelligence
 ```
 
-Replace the repository URL with your own GitHub URL.
 
 ### 2. Create and activate a virtual environment
 
