@@ -1,0 +1,94 @@
+{
+    "selected_model": "XGBoost",
+    "selection_metric": "5-fold cross-validation average precision",
+    "random_state": 42,
+    "test_size": 0.2,
+    "training_rows": 5634,
+    "testing_rows": 1409,
+    "feature_count": 19,
+    "feature_columns": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "numeric_features": [
+        "SeniorCitizen",
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "categorical_features": [
+        "gender",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "positive_class": 1,
+    "negative_class": 0,
+    "cv_folds": 5,
+    "cv_results": [
+        {
+            "Model": "XGBoost",
+            "PR_AUC_Mean": 0.6690603554923746,
+            "PR_AUC_Std": 0.019795788214568358,
+            "ROC_AUC_Mean": 0.846645213232315,
+            "Precision_Mean": 0.5229331081193276,
+            "Recall_Mean": 0.7939799331103679,
+            "F1_Mean": 0.630448475364936
+        },
+        {
+            "Model": "Logistic Regression",
+            "PR_AUC_Mean": 0.6599847261254812,
+            "PR_AUC_Std": 0.0194756703770003,
+            "ROC_AUC_Mean": 0.8459527189246974,
+            "Precision_Mean": 0.5169334242384205,
+            "Recall_Mean": 0.8013377926421403,
+            "F1_Mean": 0.6282570726199064
+        },
+        {
+            "Model": "Random Forest",
+            "PR_AUC_Mean": 0.6373667559546801,
+            "PR_AUC_Std": 0.027750074471773512,
+            "ROC_AUC_Mean": 0.8371191439311799,
+            "Precision_Mean": 0.5918420157270462,
+            "Recall_Mean": 0.6468227424749164,
+            "F1_Mean": 0.6179835137404988
+        },
+        {
+            "Model": "Dummy Classifier",
+            "PR_AUC_Mean": 0.2653532460941748,
+            "PR_AUC_Std": 9.424729039040346e-05,
+            "ROC_AUC_Mean": 0.5,
+            "Precision_Mean": 0.0,
+            "Recall_Mean": 0.0,
+            "F1_Mean": 0.0
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "threshold": 0.388,
+    "cost_false_positive": 1.0,
+    "cost_false_negative": 5.0,
+    "cost_assumptions": "Illustrative relative cost units. Not actual company financial data.",
+    "selection_method": "Minimum empirical cost on training out-of-fold predictions.",
+    "selection_data": "Training data OOF predictions",
+    "minimum_oof_cost": 2440.0,
+    "oof_top_20_percent_churn_capture": 0.5030100334448161,
+    "oof_brier_score": 0.16031271448707043,
+    "oof_log_loss": 0.47812516177058606,
+    "probability_calibration": "Evaluated, not recalibrated"
+}

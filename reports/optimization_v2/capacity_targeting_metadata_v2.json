@@ -1,0 +1,15 @@
+{
+    "method": "Out-of-fold probability ranking",
+    "preferred_calibration": "sigmoid",
+    "capacity_levels": [
+        0.1,
+        0.2,
+        0.3
+    ],
+    "false_positive_cost": 1.0,
+    "false_negative_cost": 5.0,
+    "cost_units": "Illustrative relative units, not actual company financial data.",
+    "evaluation_population": "Nested cross-validation training OOF predictions",
+    "test_set_used": false,
+    "targeting_interpretation": "Predictive customer prioritization. Retention treatment effects were not evaluated."
+}

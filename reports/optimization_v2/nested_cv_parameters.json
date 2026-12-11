@@ -1,0 +1,77 @@
+[
+    {
+        "fold": 1,
+        "parameters": {
+            "classifier__colsample_bytree": 0.7345163699169337,
+            "classifier__gamma": 0.05,
+            "classifier__learning_rate": 0.020393051840433305,
+            "classifier__max_depth": 2,
+            "classifier__min_child_weight": 7,
+            "classifier__n_estimators": 300,
+            "classifier__reg_alpha": 0.17544684707382566,
+            "classifier__reg_lambda": 0.6254761398974515,
+            "classifier__scale_pos_weight": 1.0,
+            "classifier__subsample": 0.7087041473273081
+        }
+    },
+    {
+        "fold": 2,
+        "parameters": {
+            "classifier__colsample_bytree": 0.913044397998122,
+            "classifier__gamma": 0.3,
+            "classifier__learning_rate": 0.040155291239427585,
+            "classifier__max_depth": 3,
+            "classifier__min_child_weight": 5,
+            "classifier__n_estimators": 200,
+            "classifier__reg_alpha": 0.0005126693055338864,
+            "classifier__reg_lambda": 4.5040915564740756,
+            "classifier__scale_pos_weight": 2.5,
+            "classifier__subsample": 0.9645472843469493
+        }
+    },
+    {
+        "fold": 3,
+        "parameters": {
+            "classifier__colsample_bytree": 0.7347852134493833,
+            "classifier__gamma": 0,
+            "classifier__learning_rate": 0.024818539553628963,
+            "classifier__max_depth": 2,
+            "classifier__min_child_weight": 3,
+            "classifier__n_estimators": 600,
+            "classifier__reg_alpha": 0.9180931329804326,
+            "classifier__reg_lambda": 2.0460226468780927,
+            "classifier__scale_pos_weight": 1.5,
+            "classifier__subsample": 0.94580324727893
+        }
+    },
+    {
+        "fold": 4,
+        "parameters": {
+            "classifier__colsample_bytree": 0.7279521716558538,
+            "classifier__gamma": 0.2,
+            "classifier__learning_rate": 0.027028670433901385,
+            "classifier__max_depth": 4,
+            "classifier__min_child_weight": 7,
+            "classifier__n_estimators": 300,
+            "classifier__reg_alpha": 0.005747957656203672,
+            "classifier__reg_lambda": 1.960953954548334,
+            "classifier__scale_pos_weight": 1.0,
+            "classifier__subsample": 0.701873882900603
+        }
+    },
+    {
+        "fold": 5,
+        "parameters": {
+            "classifier__colsample_bytree": 0.9909637963632282,
+            "classifier__gamma": 0.05,
+            "classifier__learning_rate": 0.017343230295460116,
+            "classifier__max_depth": 2,
+            "classifier__min_child_weight": 5,
+            "classifier__n_estimators": 300,
+            "classifier__reg_alpha": 0.10380433215950581,
+            "classifier__reg_lambda": 5.088187583572454,
+            "classifier__scale_pos_weight": 2.0,
+            "classifier__subsample": 0.9866081427368871
+        }
+    }
+]

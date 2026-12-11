@@ -1,0 +1,164 @@
+[
+    {
+        "case": "highest_risk_customer",
+        "actual_churn": 1,
+        "predicted_probability": 0.9597466588020325,
+        "classification_threshold": 0.388,
+        "predicted_churn": 1,
+        "base_probability": 0.42388840760604807,
+        "original_customer_features": {
+            "gender": "Male",
+            "SeniorCitizen": 1,
+            "Partner": "No",
+            "Dependents": "No",
+            "tenure": 1,
+            "PhoneService": "Yes",
+            "MultipleLines": "Yes",
+            "InternetService": "Fiber optic",
+            "OnlineSecurity": "No",
+            "OnlineBackup": "No",
+            "DeviceProtection": "No",
+            "TechSupport": "No",
+            "StreamingTV": "No",
+            "StreamingMovies": "No",
+            "Contract": "Month-to-month",
+            "PaperlessBilling": "Yes",
+            "PaymentMethod": "Electronic check",
+            "MonthlyCharges": 76.45,
+            "TotalCharges": 76.45
+        },
+        "top_shap_contributions": [
+            {
+                "feature": "numeric__tenure",
+                "transformed_value": -1.2816237461508113,
+                "shap_contribution": 0.166144474275848
+            },
+            {
+                "feature": "categorical__Contract_Month-to-month",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.10150484726140693
+            },
+            {
+                "feature": "numeric__TotalCharges",
+                "transformed_value": -0.9753763646120996,
+                "shap_contribution": 0.06518670582193589
+            },
+            {
+                "feature": "categorical__OnlineSecurity_No",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.03708085988713292
+            },
+            {
+                "feature": "categorical__TechSupport_No",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.0370484942452497
+            },
+            {
+                "feature": "categorical__InternetService_Fiber optic",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.03621653660716106
+            },
+            {
+                "feature": "categorical__PaymentMethod_Electronic check",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.03246589590345591
+            },
+            {
+                "feature": "numeric__SeniorCitizen",
+                "transformed_value": 2.2636062032690805,
+                "shap_contribution": 0.018597316762644242
+            },
+            {
+                "feature": "categorical__MultipleLines_No",
+                "transformed_value": 0.0,
+                "shap_contribution": 0.01781204078464628
+            },
+            {
+                "feature": "categorical__PaperlessBilling_No",
+                "transformed_value": 0.0,
+                "shap_contribution": 0.013202041107695645
+            }
+        ]
+    },
+    {
+        "case": "missed_churn_customer",
+        "actual_churn": 1,
+        "predicted_probability": 0.08264937251806259,
+        "classification_threshold": 0.388,
+        "predicted_churn": 0,
+        "base_probability": 0.42388840760604807,
+        "original_customer_features": {
+            "gender": "Female",
+            "SeniorCitizen": 0,
+            "Partner": "Yes",
+            "Dependents": "Yes",
+            "tenure": 12,
+            "PhoneService": "Yes",
+            "MultipleLines": "No",
+            "InternetService": "No",
+            "OnlineSecurity": "No internet service",
+            "OnlineBackup": "No internet service",
+            "DeviceProtection": "No internet service",
+            "TechSupport": "No internet service",
+            "StreamingTV": "No internet service",
+            "StreamingMovies": "No internet service",
+            "Contract": "Month-to-month",
+            "PaperlessBilling": "No",
+            "PaymentMethod": "Mailed check",
+            "MonthlyCharges": 19.0,
+            "TotalCharges": 233.55
+        },
+        "top_shap_contributions": [
+            {
+                "feature": "numeric__MonthlyCharges",
+                "transformed_value": -1.5241182911099815,
+                "shap_contribution": -0.1778851537749276
+            },
+            {
+                "feature": "categorical__InternetService_Fiber optic",
+                "transformed_value": 0.0,
+                "shap_contribution": -0.06472187170546505
+            },
+            {
+                "feature": "categorical__Contract_Month-to-month",
+                "transformed_value": 1.0,
+                "shap_contribution": 0.047526048998778075
+            },
+            {
+                "feature": "categorical__OnlineSecurity_No",
+                "transformed_value": 0.0,
+                "shap_contribution": -0.03708718584610434
+            },
+            {
+                "feature": "categorical__PaperlessBilling_No",
+                "transformed_value": 1.0,
+                "shap_contribution": -0.031594223050846075
+            },
+            {
+                "feature": "categorical__TechSupport_No",
+                "transformed_value": 0.0,
+                "shap_contribution": -0.031241693585240017
+            },
+            {
+                "feature": "numeric__tenure",
+                "transformed_value": -0.8338606629262776,
+                "shap_contribution": 0.0249045724952208
+            },
+            {
+                "feature": "categorical__MultipleLines_No",
+                "transformed_value": 1.0,
+                "shap_contribution": -0.01978503104470784
+            },
+            {
+                "feature": "numeric__SeniorCitizen",
+                "transformed_value": -0.44177295439277764,
+                "shap_contribution": -0.013160852039109277
+            },
+            {
+                "feature": "numeric__TotalCharges",
+                "transformed_value": -0.9064426821311126,
+                "shap_contribution": 0.011295751711915407
+            }
+        ]
+    }
+]

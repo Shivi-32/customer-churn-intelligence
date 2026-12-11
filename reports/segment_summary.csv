@@ -1,0 +1,6 @@
+CustomerSegment,Customers,AverageChurnProbability,ActualChurnRate,CustomerShare
+High Risk - Early Tenure,351,75.76,56.41,24.91
+High Risk - Month-to-Month,267,64.55,41.2,18.95
+High Risk - Other,51,49.87,23.53,3.62
+Low Risk,529,7.27,3.97,37.54
+Medium Risk,211,28.93,15.64,14.98

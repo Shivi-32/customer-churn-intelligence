@@ -1,0 +1,17 @@
+# Core data and machine-learning libraries
+numpy>=2.0,<3.0
+pandas>=2.2,<4.0
+scipy>=1.14,<2.0
+scikit-learn>=1.5,<2.0
+xgboost>=2.1,<4.0
+shap>=0.47,<1.0
+joblib>=1.4,<2.0
+
+# Visualisation and application
+matplotlib>=3.9,<4.0
+seaborn>=0.13,<1.0
+plotly>=5.24,<7.0
+streamlit>=1.40,<2.0
+
+# Tests
+pytest>=8.3,<10.0

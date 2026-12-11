@@ -1,0 +1,12 @@
+{
+    "model": "Optimized V2",
+    "calibration": "Sigmoid",
+    "explained_observations": 30,
+    "background_observations": 50,
+    "permutations": 2,
+    "feature_count": 19,
+    "maximum_reconstruction_error": 7.771561172376096e-16,
+    "mean_reconstruction_error": 1.700029006457271e-16,
+    "explanation_time_seconds": 4.966807100001461,
+    "explanations_verified": true
+}

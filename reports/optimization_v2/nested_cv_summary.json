@@ -1,0 +1,14 @@
+{
+    "model": "Optimized XGBoost V2",
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "iterations_per_inner_search": 10,
+    "pooled_oof_pr_auc": 0.64398058471486,
+    "pooled_oof_roc_auc": 0.8412172814107748,
+    "pooled_oof_brier_score": 0.1414719358435074,
+    "pooled_oof_log_loss": 0.43164214825724345,
+    "mean_outer_pr_auc": 0.6669356587733973,
+    "std_outer_pr_auc": 0.022506197534095804,
+    "mean_outer_roc_auc": 0.8486495919714467,
+    "reserved_test_used": false
+}

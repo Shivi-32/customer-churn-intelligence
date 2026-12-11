@@ -1,0 +1,15 @@
+{
+    "classification_threshold": 0.388,
+    "medium_risk_threshold": 0.2,
+    "segments": {
+        "High Risk - Early Tenure": "Probability >= classification threshold and tenure <= 12 months",
+        "High Risk - Month-to-Month": "Probability >= classification threshold, tenure > 12 months and month-to-month contract",
+        "High Risk - Other": "Probability >= classification threshold and does not meet the previous priority rules",
+        "Medium Risk": "Probability >= medium threshold and below classification threshold",
+        "Low Risk": "Probability below medium threshold"
+    },
+    "segmentation_method": "Deterministic rule-based classification",
+    "model": "Frozen XGBoost pipeline",
+    "actual_churn_used_for_segmentation": false,
+    "evaluation_population": "Held-out test partition"
+}

@@ -1,0 +1,23 @@
+{
+    "model_version": "Optimized V2",
+    "calibration_method": "sigmoid",
+    "threshold": 0.17300000000000001,
+    "cost_false_positive": 1.0,
+    "cost_false_negative": 5.0,
+    "selection_metric": "Minimum empirical OOF business cost",
+    "threshold_selection_data": "Nested cross-validation sigmoid-calibrated OOF predictions",
+    "minimum_oof_cost": 2386.0,
+    "oof_threshold_metrics": {
+        "threshold": 0.17300000000000001,
+        "accuracy": 0.6964856230031949,
+        "precision": 0.46250435995814443,
+        "recall": 0.8869565217391304,
+        "f1_score": 0.6079779917469051,
+        "true_negative": 2598,
+        "false_positive": 1541,
+        "false_negative": 169,
+        "true_positive": 1326,
+        "total_business_cost": 2386.0
+    },
+    "reserved_test_used": false
+}

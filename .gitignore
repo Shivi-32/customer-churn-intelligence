@@ -1,0 +1,35 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Build and temporary output
+build/
+dist/
+*.log
+*.tmp
+
+# NOTE: Trained .joblib model artifacts are intentionally NOT ignored.
+# They are required for the application and are included in this repository.

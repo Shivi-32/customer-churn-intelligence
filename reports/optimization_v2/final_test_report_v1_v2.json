@@ -1,0 +1,63 @@
+{
+    "comparison": "Baseline V1 vs Calibrated V2",
+    "test_observations": 1409,
+    "test_churn_rate": 0.2654364797728886,
+    "false_positive_cost": 1.0,
+    "false_negative_cost": 5.0,
+    "v1": {
+        "Threshold": 0.388,
+        "Accuracy": 0.7139815471965933,
+        "Precision": 0.47832585949177875,
+        "Recall": 0.8556149732620321,
+        "F1": 0.613614573346117,
+        "ROC_AUC": 0.8455204216073782,
+        "PR_AUC": 0.6633879608823625,
+        "Brier_Score": 0.16127775609493256,
+        "Log_Loss": 0.4810810983181,
+        "Specificity": 0.6628019323671498,
+        "TN": 686,
+        "FP": 349,
+        "FN": 54,
+        "TP": 320,
+        "Business_Cost": 619.0
+    },
+    "v2": {
+        "Threshold": 0.17300000000000001,
+        "Accuracy": 0.6912704045422285,
+        "Precision": 0.4575799721835883,
+        "Recall": 0.8796791443850267,
+        "F1": 0.6020128087831657,
+        "ROC_AUC": 0.8476129582267691,
+        "PR_AUC": 0.6664815288838428,
+        "Brier_Score": 0.1345218074087961,
+        "Log_Loss": 0.4130863424843299,
+        "Specificity": 0.6231884057971014,
+        "TN": 645,
+        "FP": 390,
+        "FN": 45,
+        "TP": 329,
+        "Business_Cost": 615.0
+    },
+    "bootstrap": {
+        "PR_AUC_difference_V2_minus_V1": 0.003093568001480307,
+        "PR_AUC_difference_CI_95": [
+            -0.004581276619079991,
+            0.011243383686105994
+        ],
+        "ROC_AUC_difference_V2_minus_V1": 0.0020925366193909056,
+        "ROC_AUC_difference_CI_95": [
+            -0.0014729778604460231,
+            0.006105233924926867
+        ],
+        "bootstrap_iterations": 1000,
+        "method": "Paired stratified bootstrap"
+    },
+    "test_set_used_during_v2_training": false,
+    "test_set_used_for_v2_threshold_selection": false,
+    "comparison_notes": [
+        "Both models evaluated on identical test observations.",
+        "V1 had been evaluated previously during development.",
+        "V2 reserved test evaluation was performed after model and threshold freezing.",
+        "Business cost values are illustrative relative units."
+    ]
+}

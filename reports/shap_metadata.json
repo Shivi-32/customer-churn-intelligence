@@ -1,0 +1,12 @@
+{
+    "explainer": "SHAP TreeExplainer",
+    "model": "XGBoost",
+    "explained_output": "Positive-class predicted probability",
+    "feature_perturbation": "interventional",
+    "background_observations": 100,
+    "explained_observations": 300,
+    "transformed_feature_count": 45,
+    "maximum_additivity_error": 2.251483027515544e-07,
+    "additivity_verified": true,
+    "threshold": 0.388
+}

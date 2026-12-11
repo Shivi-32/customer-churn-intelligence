@@ -1,0 +1,13 @@
+{
+    "comparison_method": "Nested outer validation with internal calibration CV",
+    "outer_folds": 5,
+    "calibration_folds": 3,
+    "methods": [
+        "uncalibrated",
+        "sigmoid",
+        "isotonic"
+    ],
+    "provisional_calibration_method": "sigmoid",
+    "selection_basis": "Lowest mean outer-fold Brier Score, with Log Loss as secondary criterion.",
+    "test_set_used": false
+}
